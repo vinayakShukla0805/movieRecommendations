@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendations</title>
+    <link rel="stylesheet" href="/result.css">
+</head>
+<body>
+
+    <a href="/" class="back">← Back</a>
+
+    <% if (error) { %>
+        <h2 class="error"><%= error %></h2>
+    <% } else { %>
+        <h1>Recommendations for "<%= movie %>"</h1>
+
+        <!-- Card Container -->
+        <div class="card-container">
+            <% recommendations.forEach(r => { %>
+                <div class="card">
+                    <h2><%= r.title %></h2>
+                    <p><strong>Genres:</strong> <%= r.genres.join(", ") %></p>
+                    <p><strong>Cast:</strong> <%= r.cast.join(", ") %></p>
+                    <p><strong>IMDB Rating:</strong> <%= r.rating %></p>
+                </div>
+            <% }) %>
+        </div>
+
+    <% } %>
+
+</body>
+</html>

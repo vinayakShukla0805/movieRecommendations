@@ -1,0 +1,35 @@
+/* Card container */
+.card-container {
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Individual movie card */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #1f2937;
+}
+
+.card p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #374151;
+}
